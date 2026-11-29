@@ -42,8 +42,8 @@ importers:
         specifier: 0.1.0
         version: 0.1.0(typescript@6.0.3)(vue@3.6.0-rc.17(typescript@6.0.3))
       '@vesperjs/vue':
-        specifier: 0.17.0
-        version: 0.17.0(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.17)(@vue/runtime-core@3.6.0-rc.17)(@vue/runtime-dom@3.6.0-rc.17)(vue@3.6.0-rc.17(typescript@6.0.3))
+        specifier: 0.17.1
+        version: 0.17.1(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.17)(@vue/runtime-core@3.6.0-rc.17)(@vue/runtime-dom@3.6.0-rc.17)(vue@3.6.0-rc.17(typescript@6.0.3))
       '@vue/reactivity':
         specifier: ^3.6.0-rc.17
         version: 3.6.0-rc.17
@@ -949,13 +949,13 @@ packages:
   '@valibot-i18n/vue@0.1.0':
     resolution: {integrity: sha512-0HklG7qoE5erFIjhEUWsHX2sTGdGzNDo0QdMPyDlz3qRHCyI0D/cI/bb+09TXEAKUhqh9AZTU03RRiq7lMOysg==}
 
-  '@vesperjs/shared@0.17.0':
-    resolution: {integrity: sha512-Ggx9CtRhX7i1MjJwZHfQ6FVtSWABvsL4F59n2XTmPK3cYL4gpC90pB6h3eK4Vy3TXARLaEXGUfKHRMhzXqMuNQ==}
+  '@vesperjs/shared@0.17.1':
+    resolution: {integrity: sha512-DvYDh9EYsxkAsOIJcg4Ny86FHsYFRA4hYfrav0+o2+jIx3QhW/OX0qZeeslSt9XU1eMYiFWMC/o/ku0i1NRMlw==}
     peerDependencies:
       '@vue/reactivity': ^3.5.46 || ^3.6.0-rc.17
 
-  '@vesperjs/vue@0.17.0':
-    resolution: {integrity: sha512-3qlPqyNhwXMG7g8kTAjLWmSfnZI4mvkQUIK4/ctdQyX9Vuv089k4gfv/beMVgVc0Dp+PVR62y6u+4WcGUBxzdA==}
+  '@vesperjs/vue@0.17.1':
+    resolution: {integrity: sha512-h5s9Oju1iadn+FCxOsMTEuyHm2mkm27w+dwOuyEORI0xXHfESHaBd37f/wMpeNWDD00VT9XeP2uAAgUt+HqiUQ==}
     peerDependencies:
       '@vue/reactivity': ^3.5.46 || ^3.6.0-rc.17
       '@vue/runtime-core': ^3.5.46 || ^3.6.0-rc.17
@@ -2941,18 +2941,18 @@ snapshots:
       - typescript
       - vue
 
-  '@vesperjs/shared@0.17.0(@vue/reactivity@3.6.0-rc.17)':
+  '@vesperjs/shared@0.17.1(@vue/reactivity@3.6.0-rc.17)':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@vue/reactivity': 3.6.0-rc.17
 
-  '@vesperjs/vue@0.17.0(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.17)(@vue/runtime-core@3.6.0-rc.17)(@vue/runtime-dom@3.6.0-rc.17)(vue@3.6.0-rc.17(typescript@6.0.3))':
+  '@vesperjs/vue@0.17.1(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.17)(@vue/runtime-core@3.6.0-rc.17)(@vue/runtime-dom@3.6.0-rc.17)(vue@3.6.0-rc.17(typescript@6.0.3))':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@nanostores/persistent': 1.3.5(nanostores@1.5.5)
       '@nanostores/router': 2.0.1(nanostores@1.5.5)
       '@nanostores/vue': 1.1.0(@vue/devtools-api@8.2.1)(nanostores@1.5.5)(vue@3.6.0-rc.17(typescript@6.0.3))
-      '@vesperjs/shared': 0.17.0(@vue/reactivity@3.6.0-rc.17)
+      '@vesperjs/shared': 0.17.1(@vue/reactivity@3.6.0-rc.17)
       '@vue/reactivity': 3.6.0-rc.17
       '@vue/runtime-core': 3.6.0-rc.17
       '@vue/runtime-dom': 3.6.0-rc.17
