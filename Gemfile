@@ -65,7 +65,7 @@ gem "rambulance", "~> 3.3.0"
 gem "devise", "5.0.4"
 gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
-gem "jwt", "3.3.1"
+gem "jwt", "3.3.2"
 
 gem "googleauth", "~> 1.17.8"
 
@@ -73,7 +73,7 @@ gem "googleauth", "~> 1.17.8"
 gem "config", "~> 5.6.1"
 
 # paging
-gem "pagy", "~> 43.8.7"
+gem "pagy", "~> 43.8.8"
 
 # tags
 gem "no_fly_list", "0.8.0"
