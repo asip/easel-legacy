@@ -15,3 +15,5 @@ const i18n = createI18n({
 })
 
 setI18n(i18n)
+
+export { i18n }
