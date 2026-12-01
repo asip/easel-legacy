@@ -1,4 +1,4 @@
-import { computed, Ref } from '@vue/reactivity'
+import { computed, Ref } from 'vue'
 
 export const useTagList = function (str: Ref<string | null | undefined>) {
   const tagList = computed<string[] | undefined>({

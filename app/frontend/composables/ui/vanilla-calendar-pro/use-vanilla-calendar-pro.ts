@@ -1,5 +1,5 @@
 import { format, parse, tzDate, type Format } from '@formkit/tempo'
-import { computed, customRef, watch, type Ref } from '@vue/reactivity'
+import { computed, customRef, watch, type Ref } from 'vue'
 import { Calendar, type Options } from 'vanilla-calendar-pro'
 
 interface VanillaCalendarProOptions {

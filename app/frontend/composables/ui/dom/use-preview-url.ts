@@ -1,4 +1,4 @@
-import { customRef } from '@vue/reactivity'
+import { customRef } from 'vue'
 
 import { useElement } from '@vesperjs/vue'
 

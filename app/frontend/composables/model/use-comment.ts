@@ -1,4 +1,4 @@
-import { ref } from '@vue/reactivity'
+import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 import { useApi, useApiError, useEntity, useExternalErrors, useFlash } from '@vesperjs/vue'

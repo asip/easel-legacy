@@ -1,4 +1,4 @@
-import { computed, ref } from '@vue/reactivity'
+import { computed, ref } from 'vue'
 import { useRegleSchema } from '@regle/schemas'
 
 import { useLocale, useFormAction } from '@vesperjs/vue'

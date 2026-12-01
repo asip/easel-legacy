@@ -4,6 +4,8 @@ import js from '@eslint/js'
 import tsParser from '@typescript-eslint/parser'
 import tseslint from 'typescript-eslint'
 import vuePlugin from 'eslint-plugin-vue'
+// import oxlint from 'eslint-plugin-oxlint'
+import globals from 'globals'
 
 export default defineConfig([
   {
@@ -15,21 +17,24 @@ export default defineConfig([
     files: ['**/*.{js,ts}'],
     extends: [js.configs.recommended, tseslint.configs.recommended],
   },
+  ...vuePlugin.configs['flat/strongly-recommended'],
   {
     files: ['**/*.vue'],
-    extends: [vuePlugin.configs['flat/strongly-recommended']],
     languageOptions: {
+      sourceType: 'module',
+      globals: {
+        ...globals.browser,
+      },
       parserOptions: {
         parser: tsParser,
         extraFileExtensions: ['.vue'],
       },
     },
     rules: {
-      ...vuePlugin.configs['recommended'].rules,
-      //...vueESLint.configs['vue3-strongly-recommended'].rules,
       'no-useless-assignment': 0,
       'vue/no-v-html': 0,
       'vue/multi-word-component-names': 0,
     },
   },
+  // ...oxlint.buildFromOxlintConfigFile('./.oxlintrc.json'),
 ])

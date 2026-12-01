@@ -1,4 +1,4 @@
-import { customRef, type Ref } from '@vue/reactivity'
+import { customRef, type Ref } from 'vue'
 import Tagify from '@yaireo/tagify'
 
 interface AutocompleteTagsType {

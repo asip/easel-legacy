@@ -1,4 +1,4 @@
-import { customRef, type Ref } from '@vue/reactivity'
+import { customRef, type Ref } from 'vue'
 
 export const useImagePreview = function (
   url: Ref<string | null | undefined>,
