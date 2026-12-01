@@ -30,10 +30,10 @@ export const useComments = function () {
       `/frames/${frameId}/comments`,
     )
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      const commentList: [CommentResource] | undefined = data?.comments
+      const commentList: [CommentResource] | undefined = data?.value?.comments
       // globalThis.console.log(commentList);
       comments.value.splice(0, comments.value.length)
       if (commentList) {

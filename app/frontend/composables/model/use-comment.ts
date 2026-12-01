@@ -86,7 +86,7 @@ export const useComment = function () {
 
     clearExternalErrors()
 
-    if (error) backendErrorInfo.value = error
+    if (error.value) backendErrorInfo.value = error.value
   }
 
   const updateComment = async (): Promise<void> => {
@@ -111,10 +111,10 @@ export const useComment = function () {
 
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (commentAttrs) {
-      setComment({ from: commentAttrs })
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (commentAttrs.value) {
+      setComment({ from: commentAttrs.value })
     }
   }
 
@@ -131,7 +131,7 @@ export const useComment = function () {
 
     clearExternalErrors()
 
-    if (error) backendErrorInfo.value = error
+    if (error.value) backendErrorInfo.value = error.value
   }
 
   return {

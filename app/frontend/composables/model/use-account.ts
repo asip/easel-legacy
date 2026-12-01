@@ -37,12 +37,12 @@ export const useAccount = function () {
       '/account',
     )
 
-    if (error) {
+    if (error.value) {
       off.value = true
-      backendErrorInfo.value = error
+      backendErrorInfo.value = error.value
       clearAccount()
-    } else if (accountAttrs) {
-      account.value.id = accountAttrs.id
+    } else if (accountAttrs.value) {
+      account.value.id = accountAttrs.value?.id
     }
   }
 
