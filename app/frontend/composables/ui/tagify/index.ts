@@ -1,1 +1,1 @@
-export { useTagify } from './use-tagify'
+export { useTagify } from './tagify'

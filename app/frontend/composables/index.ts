@@ -1,6 +1,3 @@
-export { useRegleI18n } from './use-regle-i18n'
-export { useValibotI18n } from './use-valibot-i18n'
-
 export {
   useElements,
   usePreviewUrl,
@@ -27,7 +24,10 @@ export { useCommentSchemas, useFrameSearchSchema } from './model/validation'
 
 export { useCriteriaCookie, useRefCookie, usePageCookie, useTimeZoneCookie } from './cookie'
 
-export { useConfig } from './use-config'
-export type { ConfigType } from './use-config'
+export { useRegleI18n } from './regle-i18n'
+export { useValibotI18n } from './valibot-i18n'
 
-export { useRoute } from './use-route'
+export { useConfig } from './config'
+export type { ConfigType } from './config'
+
+export { useRoute } from './route'

@@ -1,1 +1,1 @@
-export { useVanillaCalendarPro } from './use-vanilla-calendar-pro'
+export { useVanillaCalendarPro } from './vanilla-calendar-pro'

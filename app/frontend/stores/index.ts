@@ -1,4 +1,4 @@
 export { $router } from './nano'
 
-export { useAccountStore } from './use-account-store'
-export { useCommentsStore } from './use-comments-store'
+export { useAccountStore } from './account-store'
+export { useCommentsStore } from './comments-store'

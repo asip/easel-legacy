@@ -1,1 +1,1 @@
-export { usePhotoSwipe } from './use-photo-swipe'
+export { usePhotoSwipe } from './photo-swipe'

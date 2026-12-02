@@ -1,2 +1,2 @@
-export { useCommentSchemas } from './use-comment-schemas'
-export { useFrameSearchSchema } from './use-frame-search-schema'
+export { useCommentSchemas } from './comment-schemas'
+export { useFrameSearchSchema } from './frame-search-schema'
