@@ -4,6 +4,8 @@ import ApplicationController from './application-controller'
 
 import { useGLightbox } from '@/composables/ui'
 
+const glightbox = (await import('glightbox')).default
+
 export default class GLightboxController extends ApplicationController {
   static values = {
     selector: String,
@@ -14,7 +16,7 @@ export default class GLightboxController extends ApplicationController {
   lightbox: ReturnType<typeof GLightbox> | null = null
 
   connect(): void {
-    const { lightbox, init } = useGLightbox(this.selectorValue)
+    const { lightbox, init } = useGLightbox({ func: glightbox, selector: this.selectorValue })
     init()
     this.lightbox = lightbox
   }
