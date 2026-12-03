@@ -99,11 +99,13 @@ const reload401404 = async (): Promise<void> => {
   if (
     backendErrorInfo.value.status == 401 ||
     (backendErrorInfo.value.status == 404 &&
+      backendErrorInfo.value.error &&
       (backendErrorInfo.value.error as BackendErrorResource).source == 'Frame')
   ) {
     reload()
   } else if (
     backendErrorInfo.value.status == 404 &&
+    backendErrorInfo.value.error &&
     (backendErrorInfo.value.error as BackendErrorResource).source == 'Comment'
   ) {
     await getComments(`${commentModel.value?.frame_id}`)
