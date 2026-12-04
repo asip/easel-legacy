@@ -16,7 +16,7 @@ export default class GLightboxController extends ApplicationController {
   lightbox: ReturnType<typeof GLightbox> | null = null
 
   connect(): void {
-    const { lightbox, init } = useGLightbox({ init: glightbox, selector: this.selectorValue })
+    const { lightbox, init } = useGLightbox({ factory: glightbox, selector: this.selectorValue })
     init()
     this.lightbox = lightbox
   }
