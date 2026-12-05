@@ -1,4 +1,6 @@
 allowBuilds:
   '@parcel/watcher': false
+minimumReleaseAgeExclude:
+  - '@valibot-i18n/vue@0.2.0'
 overrides:
   vue: ^3.6.0-rc.17
