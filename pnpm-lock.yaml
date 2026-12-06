@@ -42,8 +42,8 @@ importers:
         specifier: 0.2.0
         version: 0.2.0(typescript@6.0.3)(vue@3.6.0-rc.18(typescript@6.0.3))
       '@vesperjs/vue':
-        specifier: 0.18.0
-        version: 0.18.0(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.18)(@vue/runtime-core@3.6.0-rc.18)(@vue/runtime-dom@3.6.0-rc.18)(vue@3.6.0-rc.18(typescript@6.0.3))
+        specifier: 0.18.1
+        version: 0.18.1(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.18)(@vue/runtime-core@3.6.0-rc.18)(@vue/runtime-dom@3.6.0-rc.18)(vue@3.6.0-rc.18(typescript@6.0.3))
       '@yaireo/tagify':
         specifier: ^4.39.0
         version: 4.39.0(prop-types@15.8.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1074,17 +1074,17 @@ packages:
   '@valibot-i18n/vue@0.2.0':
     resolution: {integrity: sha512-gefhDhLKU92oq5Du2lGHNSVnaz3TlqokjmYUdRX8fLKtPT47dXX7P95rcRWNL44IYKMLVqIyFp0wY9qCeM+JYA==}
 
-  '@vesperjs/shared@0.18.0':
-    resolution: {integrity: sha512-f3nyeAyWNtUh2EN9BnLCVtJaa9wlR2XQr4Pt9vvAEV/Gz5bFQIiC09TeHiiMcffMoqJ79s5fM2fJEwuJ/INXJA==}
+  '@vesperjs/shared@0.18.1':
+    resolution: {integrity: sha512-Bq5w1yz60kBBpIaK3N2Qt9nwMgo034gWCvLAP0m6FEtF9NRNka+HmxqouH5ScuPImi4v/ZzIfvehomUW2274Gw==}
     peerDependencies:
-      '@vue/reactivity': ^3.5.46 || ^3.6.0-rc.17
+      '@vue/reactivity': ^3.5.47 || ^3.6.0-rc.18
 
-  '@vesperjs/vue@0.18.0':
-    resolution: {integrity: sha512-0dDxy+Wgif2ZFLs1YYscd1fdCwnC0V3Yf9az/CTveXq8UbQbA3ixl+8fpr+ZNvar0LBO87sCrjI5woQEfkQzMA==}
+  '@vesperjs/vue@0.18.1':
+    resolution: {integrity: sha512-4MnU4T9RQbS6Xau2uIEJwu/8krGarM7tkRT6waAJyNvgPZCTamdSeLNJbei8TX7dNr+IkJl8A5ylOyHrB1fDUg==}
     peerDependencies:
-      '@vue/reactivity': ^3.5.46 || ^3.6.0-rc.17
-      '@vue/runtime-core': ^3.5.46 || ^3.6.0-rc.17
-      '@vue/runtime-dom': ^3.5.46 || ^3.6.0-rc.17
+      '@vue/reactivity': ^3.5.47 || ^3.6.0-rc.18
+      '@vue/runtime-core': ^3.5.47 || ^3.6.0-rc.18
+      '@vue/runtime-dom': ^3.5.47 || ^3.6.0-rc.18
       vue: ^3.6.0-rc.18
 
   '@vitejs/plugin-vue@6.1.1':
@@ -3153,18 +3153,18 @@ snapshots:
       - typescript
       - vue
 
-  '@vesperjs/shared@0.18.0(@vue/reactivity@3.6.0-rc.18)':
+  '@vesperjs/shared@0.18.1(@vue/reactivity@3.6.0-rc.18)':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@vue/reactivity': 3.6.0-rc.18
 
-  '@vesperjs/vue@0.18.0(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.18)(@vue/runtime-core@3.6.0-rc.18)(@vue/runtime-dom@3.6.0-rc.18)(vue@3.6.0-rc.18(typescript@6.0.3))':
+  '@vesperjs/vue@0.18.1(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.18)(@vue/runtime-core@3.6.0-rc.18)(@vue/runtime-dom@3.6.0-rc.18)(vue@3.6.0-rc.18(typescript@6.0.3))':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@nanostores/persistent': 1.3.5(nanostores@1.5.5)
       '@nanostores/router': 2.0.1(nanostores@1.5.5)
       '@nanostores/vue': 1.1.0(@vue/devtools-api@8.2.1)(nanostores@1.5.5)(vue@3.6.0-rc.18(typescript@6.0.3))
-      '@vesperjs/shared': 0.18.0(@vue/reactivity@3.6.0-rc.18)
+      '@vesperjs/shared': 0.18.1(@vue/reactivity@3.6.0-rc.18)
       '@vue/reactivity': 3.6.0-rc.18
       '@vue/runtime-core': 3.6.0-rc.18
       '@vue/runtime-dom': 3.6.0-rc.18

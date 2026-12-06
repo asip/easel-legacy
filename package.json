@@ -20,7 +20,7 @@
     "@regle/rules": "^1.30.2",
     "@regle/schemas": "^1.30.2",
     "@valibot-i18n/vue": "0.2.0",
-    "@vesperjs/vue": "0.18.0",
+    "@vesperjs/vue": "0.18.1",
     "@yaireo/tagify": "^4.39.0",
     "glightbox": "^3.3.1",
     "lucide-static": "^1.87.0",
