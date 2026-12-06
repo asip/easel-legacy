@@ -250,7 +250,7 @@ GEM
       reline (>= 0.4.2)
     jmespath (1.6.2)
     json (3.2.0)
-    jwt (3.3.2)
+    jwt (3.4.0)
       base64
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
@@ -571,7 +571,7 @@ DEPENDENCIES
   googleauth (~> 1.17.10)
   image_processing (~> 2.3.0)
   imgproxy (~> 3.0.0)
-  jwt (= 3.3.2)
+  jwt (= 3.4.0)
   motor-admin (= 0.5.0)
   mutex_m (~> 0.3.0)
   no_fly_list (= 0.8.0)

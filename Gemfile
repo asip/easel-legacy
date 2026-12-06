@@ -65,7 +65,7 @@ gem "rambulance", "~> 3.3.0"
 gem "devise", "5.0.4"
 gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
-gem "jwt", "3.3.2"
+gem "jwt", "3.4.0"
 
 gem "googleauth", "~> 1.17.10"
 
