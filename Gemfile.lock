@@ -239,7 +239,7 @@ GEM
       logger
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.3.0)
+    image_processing (2.3.1)
     imgproxy (3.0.0)
       anyway_config (~> 2.6)
     io-console (0.9.5)
@@ -337,8 +337,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pg (1.7.0)
-    pg (1.7.0-arm64-darwin)
+    pg (1.7.1)
+    pg (1.7.1-arm64-darwin)
     pg_query (6.2.5)
       google-protobuf (>= 4.34.0)
     pp (0.6.4)
@@ -487,7 +487,7 @@ GEM
       ffi (~> 1.12)
       logger
     securerandom (0.4.1)
-    shrine (3.12.0)
+    shrine (3.12.1)
       content_disposition (~> 1.0)
       down (>= 6.1.2, < 7)
     signet (0.22.2)
@@ -569,7 +569,7 @@ DEPENDENCIES
   discard (~> 2.0.0)
   erb_lint (~> 0.9.0)
   googleauth (~> 1.17.10)
-  image_processing (~> 2.3.0)
+  image_processing (~> 2.3.1)
   imgproxy (~> 3.0.0)
   jwt (= 3.4.0)
   motor-admin (= 0.5.0)
@@ -578,7 +578,7 @@ DEPENDENCIES
   oj (= 3.17.8)
   omniauth-google-oauth2 (= 1.2.3)
   pagy (~> 43.8.9)
-  pg (~> 1.7.0)
+  pg (~> 1.7.1)
   pg_query (~> 6.2.5)
   propshaft (~> 1.3.2)
   prosopite (~> 2.5.0)
@@ -598,7 +598,7 @@ DEPENDENCIES
   rubocop-rails-omakase (~> 1.1.0)
   ruby-lsp (~> 0.26.11)
   ruby-vips (~> 2.3.0)
-  shrine (~> 3.12.0)
+  shrine (~> 3.12.1)
   stimulus-rails (~> 1.3.4)
   thruster (~> 0.1.28)
   traceroute (~> 0.8.1)
@@ -611,4 +611,4 @@ DEPENDENCIES
   web-console (~> 4.3.0)
 
 BUNDLED WITH
-  4.1.0
+  4.1.1
