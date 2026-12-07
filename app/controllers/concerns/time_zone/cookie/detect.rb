@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-# TimeZone::Detect module
-module TimeZone::Detect
+# TimeZone::Cookie::Detect module
+module TimeZone::Cookie::Detect
   extend ActiveSupport::Concern
 
   included do

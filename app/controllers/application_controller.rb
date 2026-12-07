@@ -4,7 +4,7 @@
 class ApplicationController < Vesper::Controller
   include Device::Detect
   include Locale::Detect
-  include TimeZone::Detect
+  include TimeZone::Cookie::Detect
   include NPlusOne::Query::Detection unless Rails.env.production? || Rails.env.test?
   include PageTransition::Location
   include Account::Authentication
