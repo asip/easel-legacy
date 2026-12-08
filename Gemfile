@@ -14,7 +14,7 @@ gem "propshaft", "~> 1.3.2"
 gem "pg", "~> 1.7.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.1.4"
+gem "puma", "~> 8.2.0"
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", "~> 0.1.28", require: false
