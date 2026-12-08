@@ -113,7 +113,7 @@ end
 group :development do
   gem "brakeman", "~> 8.1.1", require: false
   gem "bullet", "~> 8.3.1"
-  gem "pg_query", "~> 6.2.5"
+  gem "pg_query", "~> 18.1.0"
   gem "prosopite", "~> 2.5.0"
 
   # Use console on exceptions pages [https://github.com/rails/web-console]
