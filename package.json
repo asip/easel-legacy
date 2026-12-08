@@ -32,7 +32,7 @@
     "turbo-mount": "^0.4.5",
     "valibot": "^1.6.0",
     "vanilla-calendar-pro": "^3.4.2",
-    "vue-i18n": "^11.4.25"
+    "vue-i18n": "^11.4.26"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
