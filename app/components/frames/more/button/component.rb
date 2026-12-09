@@ -8,5 +8,6 @@ class Frames::More::Button::Component < ViewComponent::Base
     @action = action
     @page = page
     @pagy = pagy
+    @padding_class = @page.present? ? @id == "load-prev" ? " mt-2" : "" : ""
   end
 end
