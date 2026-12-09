@@ -1,0 +1,16 @@
+{
+  "ja": {
+    "action": {
+      "administration": {
+        "title": "管理画面ログイン",
+        "login": "ログイン"
+      },
+      "login": {
+        "invalid": "が間違っています"
+      },
+      "error": {
+        "login": "ページを再読み込みし、ログインしてください"
+      }
+    }
+  }
+}
