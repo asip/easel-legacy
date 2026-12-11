@@ -120,7 +120,7 @@ group :development do
   gem "web-console", "~> 4.3.0"
 
   # Add speed badges [https://github.com/MiniProfiler/rack-mini-profiler]
-  gem "rack-mini-profiler", "~> 5.0.0"
+  gem "rack-mini-profiler", "~> 5.0.2"
 
   gem "annotaterb", "~> 4.26.0"
   gem "rails-erd", "~> 2.2.0"
