@@ -106,7 +106,7 @@ gem "vesper-rails", "~> 0.5.0"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
-  gem "debug", "~> 1.11.2", platforms: %i[mri windows], require: "debug/prelude"
+  gem "debug", "~> 1.11.2"
   # gem "rspec-rails", "~> 8.0.2"
 end
 
