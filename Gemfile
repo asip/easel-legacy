@@ -17,7 +17,7 @@ gem "pg", "~> 1.7.1"
 gem "puma", "~> 8.2.0"
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
-gem "thruster", "~> 0.1.28", require: false
+gem "thruster", "~> 0.1.29", require: false
 
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem "turbo-rails", "~> 2.0.23"
@@ -47,7 +47,7 @@ gem "rails_vite", "~> 0.4.0"
 gem "view_component", "~> 4.25.0"
 
 # Shrine
-gem "aws-sdk-s3", "~> 1.247.0"
+gem "aws-sdk-s3", "~> 1.248.0"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.3.1"
 gem "shrine", "~> 3.12.1"
