@@ -106,7 +106,7 @@ gem "vesper-rails", "~> 0.5.0"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
-  gem "debug", "~> 1.11.1", platforms: %i[mri windows], require: "debug/prelude"
+  gem "debug", "~> 1.11.2", platforms: %i[mri windows], require: "debug/prelude"
   # gem "rspec-rails", "~> 8.0.2"
 end
 
@@ -114,7 +114,7 @@ group :development do
   gem "brakeman", "~> 8.1.1", require: false
   gem "bullet", "~> 8.3.1"
   gem "pg_query", "~> 18.1.0"
-  gem "prosopite", "~> 2.5.0"
+  gem "prosopite", "~> 2.6.0"
 
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console", "~> 4.3.0"
