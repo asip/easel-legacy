@@ -1,8 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="ja">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    >
+
     <%= csrf_meta_tags %>
 
     <title>Easel Legacy</title>
@@ -16,9 +22,11 @@
       Visit the guide for more information: https://github.com/skryukov/rails_vite
     -->
   </head>
+
   <body class="min-h-screen">
     <%= render Admins::Header::Component.new %>
     <div id="flash_message"></div>
+
     <div class="container mx-auto">
       <%= yield %>
     </div>
