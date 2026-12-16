@@ -47,7 +47,7 @@ gem "rails_vite", "~> 0.4.0"
 gem "view_component", "~> 4.25.0"
 
 # Shrine
-gem "aws-sdk-s3", "~> 1.248.0"
+gem "aws-sdk-s3", "~> 1.248.1"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.3.1"
 gem "shrine", "~> 3.12.1"
@@ -67,7 +67,7 @@ gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
 gem "jwt", "3.4.0"
 
-gem "googleauth", "~> 1.17.10"
+gem "googleauth", "~> 1.17.11"
 
 # settings
 gem "config", "~> 5.6.1"
