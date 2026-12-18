@@ -53,9 +53,9 @@ export const useTagify = function (
     extensions(tagify)
   }
 
-  let extensions : (tagify: Tagify) => void = () => undefined
+  let extensions: (tagify: Tagify) => void = () => undefined
 
-  const extend = (func: (tagify: Tagify) => void ): void => {
+  const extend = (func: (tagify: Tagify) => void): void => {
     extensions = func
   }
 
@@ -96,5 +96,5 @@ export const useTagify = function (
     tagify = null
   }
 
-  return { tagify, tags, init, close }
+  return { tagify, tags, init, extend, close }
 }
