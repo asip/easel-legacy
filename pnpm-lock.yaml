@@ -28,16 +28,16 @@ importers:
         version: 2.0.1(nanostores@1.5.5)
       '@regle-rules/i18n':
         specifier: 0.2.3
-        version: 0.2.3(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+        version: 0.2.3(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
       '@regle/core':
         specifier: ^1.30.2
-        version: 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+        version: 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
       '@regle/rules':
         specifier: ^1.30.2
-        version: 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+        version: 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
       '@regle/schemas':
         specifier: ^1.30.2
-        version: 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(valibot@1.6.0(typescript@6.0.3))(vue@3.6.0-rc.19(typescript@6.0.3))
+        version: 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(valibot@1.6.0(typescript@6.0.3))(vue@3.6.0-rc.19(typescript@6.0.3))
       '@valibot-i18n/vue':
         specifier: 0.2.0
         version: 0.2.0(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3))
@@ -57,11 +57,11 @@ importers:
         specifier: ^1.5.5
         version: 1.5.5
       photoswipe:
-        specifier: 5.4.4
+        specifier: ^5.4.4
         version: 5.4.4
       pinia:
-        specifier: 4.1.0
-        version: 4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3))
+        specifier: ^4.1.1
+        version: 4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3))
       sanitize-html:
         specifier: ^2.19.0
         version: 2.19.0
@@ -1774,8 +1774,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pinia@4.1.0:
-    resolution: {integrity: sha512-+5/HMuVjYQfKlCD5xQ7zfXn1xUzYFEa7pd0DQK5SaMfZCaFRTHlaH/c02N1FoGOdlzSiwf5EOPgJx//1QDw6gw==}
+  pinia@4.1.1:
+    resolution: {integrity: sha512-ChgJwWN8iY/HDE2RISf+DXwmmjGhi9D6r6H5hcoesQmqoQQO34ufiwUN0kNT6NGM0DlQMlPdVWo+wnbTQG+Z/A==}
     peerDependencies:
       '@vue/devtools-api': ^8.2.1
       typescript: '>=5.6.0'
@@ -2546,36 +2546,36 @@ snapshots:
 
   '@rails/actioncable@8.1.401': {}
 
-  '@regle-rules/i18n@0.2.3(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))':
+  '@regle-rules/i18n@0.2.3(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))':
     dependencies:
-      '@regle/core': 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
-      '@regle/rules': 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+      '@regle/core': 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+      '@regle/rules': 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
       vue-i18n: 11.5.2(vue@3.6.0-rc.19(typescript@6.0.3))
     transitivePeerDependencies:
       - pinia
       - vue
 
-  '@regle/core@1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))':
+  '@regle/core@1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@vue/devtools-api': 8.2.1
       type-fest: 5.10.0
       vue: 3.6.0-rc.19(typescript@6.0.3)
     optionalDependencies:
-      pinia: 4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3))
+      pinia: 4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3))
 
-  '@regle/rules@1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))':
+  '@regle/rules@1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))':
     dependencies:
-      '@regle/core': 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+      '@regle/core': 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
       type-fest: 5.10.0
     transitivePeerDependencies:
       - pinia
       - vue
 
-  '@regle/schemas@1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(valibot@1.6.0(typescript@6.0.3))(vue@3.6.0-rc.19(typescript@6.0.3))':
+  '@regle/schemas@1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(valibot@1.6.0(typescript@6.0.3))(vue@3.6.0-rc.19(typescript@6.0.3))':
     dependencies:
-      '@regle/core': 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
-      '@regle/rules': 1.30.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+      '@regle/core': 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
+      '@regle/rules': 1.30.2(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)))(vue@3.6.0-rc.19(typescript@6.0.3))
       '@standard-schema/spec': 1.1.0
       type-fest: 5.10.0
     optionalDependencies:
@@ -3612,7 +3612,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)):
+  pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.19(typescript@6.0.3)):
     dependencies:
       '@vue/devtools-api': 8.2.1
       nostics: 1.4.0
