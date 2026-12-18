@@ -49,10 +49,17 @@ export const useTagify = function (
   const init = (): void => {
     tagify = new Tagify(el, options)
 
-    events()
+    builtInEvents(tagify)
+    extensions(tagify)
   }
 
-  const events = (): void => {
+  let extensions : (tagify: Tagify) => void = () => undefined
+
+  const extend = (func: (tagify: Tagify) => void ): void => {
+    extensions = func
+  }
+
+  const builtInEvents = (tagify: Tagify): void => {
     tagify?.on('input', (ev) => {
       void (async () => {
         await onInput(ev)
