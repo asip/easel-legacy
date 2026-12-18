@@ -49,10 +49,10 @@ export const useTagify = function (
   const init = (): void => {
     tagify = new Tagify(el, options)
 
-    eventCallbacks()
+    events()
   }
 
-  const eventCallbacks = (): void => {
+  const events = (): void => {
     tagify?.on('input', (ev) => {
       void (async () => {
         await onInput(ev)
@@ -82,5 +82,12 @@ export const useTagify = function (
     autocomplete.value = value
   }
 
-  return { tagify, tags, init }
+  const close = (): void => {
+    if (!tagify) return
+
+    tagify.destroy()
+    tagify = null
+  }
+
+  return { tagify, tags, init, close }
 }
