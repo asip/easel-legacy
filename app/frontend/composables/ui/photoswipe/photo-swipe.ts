@@ -52,5 +52,9 @@ export const usePhotoSwipe = function (
     return img
   }
 
-  return { lightbox, init, extend }
+  const close = (): void => {
+    if (lightbox) lightbox.destroy()
+  }
+
+  return { lightbox, init, extend, close }
 }
