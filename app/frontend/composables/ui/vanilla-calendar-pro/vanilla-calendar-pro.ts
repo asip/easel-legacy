@@ -23,6 +23,24 @@ export const useVanillaCalendarPro = function ({
   if (options?.fmt) delete options.fmt
   // const selectionDatesMode = options?.selectionDatesMode
 
+  const builtInEvents: Options = {
+    onClickDate(self: Calendar) {
+      // globalThis.console.log(`selected:${self.context.selectedDates[0]}`)
+      // globalThis.console.log(`today:${self.context.dateToday}`)
+      if (date) {
+        /* && selectionDatesMode == 'single' */
+        const value = (self.context.selectedDates[0] ?? '') as string
+        date.value = value ? parse(format(value, fmt), fmt) : null
+      } else if (dates) {
+        /* && (selectionDatesMode == 'multiple' || selectionDatesMode == 'multiple-ranged') */
+        const values = self.context.selectedDates as string[]
+        dates.value = values.map((value) => parse(format(value, fmt), fmt))
+      }
+    },
+  }
+
+  let events: Options = {}
+
   const selectedDate = customRef<Date | null | undefined>(() => {
     return {
       get() {
@@ -122,22 +140,15 @@ export const useVanillaCalendarPro = function ({
 
     calendar = new Calendar(el.value, {
       ...options,
-      onClickDate(self) {
-        // globalThis.console.log(`selected:${self.context.selectedDates[0]}`)
-        // globalThis.console.log(`today:${self.context.dateToday}`)
-        if (date) {
-          /* && selectionDatesMode == 'single' */
-          const value = (self.context.selectedDates[0] ?? '') as string
-          date.value = value ? parse(format(value, fmt), fmt) : null
-        } else if (dates) {
-          /* && (selectionDatesMode == 'multiple' || selectionDatesMode == 'multiple-ranged') */
-          const values = self.context.selectedDates as string[]
-          dates.value = values.map((value) => parse(format(value, fmt), fmt))
-        }
-      },
+      ...builtInEvents,
+      ...events,
     })
 
     calendar.init()
+  }
+
+  const extend = (options: Options) => {
+    events = options
   }
 
   const close = () => {
@@ -158,5 +169,5 @@ export const useVanillaCalendarPro = function ({
     })
   }
 
-  return { calendar, selectedDate, selectedDates, init, close }
+  return { calendar, selectedDate, selectedDates, init, extend, close }
 }
