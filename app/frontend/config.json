@@ -1,5 +1,5 @@
 {
-  "app": {
+  "backend": {
     "api": {
       "baseURL": "/api/v1"
     }

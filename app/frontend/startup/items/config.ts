@@ -1,7 +1,7 @@
-import { app } from '@/settings.json'
+import { backend } from '@/config.json'
 
 import { useConfig } from '@/composables'
 
 const { baseURL } = useConfig()
 
-baseURL.value = app.api.baseURL
+baseURL.value = backend.api.baseURL
