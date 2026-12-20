@@ -65,7 +65,7 @@ gem "rambulance", "~> 3.3.0"
 gem "devise", "5.0.4"
 gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
-gem "jwt", "3.4.0"
+gem "jwt", "3.5.0"
 
 gem "googleauth", "~> 1.18.0"
 
@@ -108,7 +108,7 @@ gem "herb", "~> 0.11.3"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
-  gem "debug", "~> 1.12.0"
+  gem "debug", "~> 1.13.0"
   # gem "rspec-rails", "~> 8.0.2"
 end
 
