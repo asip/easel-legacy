@@ -73,7 +73,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.6.1"
 
 # paging
-gem "pagy", "~> 43.8.10"
+gem "pagy", "~> 43.8.11"
 
 # tags
 gem "no_fly_list", "0.8.0"
@@ -108,7 +108,7 @@ gem "herb", "~> 0.11.3"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
-  gem "debug", "~> 1.13.0"
+  gem "debug", "~> 1.13.2"
   # gem "rspec-rails", "~> 8.0.2"
 end
 
@@ -116,7 +116,7 @@ group :development do
   gem "brakeman", "~> 8.1.1", require: false
   gem "bullet", "~> 8.3.1"
   gem "pg_query", "~> 18.1.0"
-  gem "prosopite", "~> 2.6.0"
+  gem "prosopite", "~> 2.6.1"
 
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console", "~> 4.3.0"
