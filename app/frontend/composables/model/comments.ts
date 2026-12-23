@@ -7,7 +7,7 @@ import type { Comment, CommentResource, CommentsResource } from '@/types'
 import { useCommentsStore } from '@/stores'
 
 export const useComments = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { flash, clearFlash } = useFlash()
   const { create } = useEntity<Comment, CommentResource>()
@@ -26,7 +26,7 @@ export const useComments = function () {
     clearFlash()
     // console.log(frameId)
 
-    const { data, error } = await queryApi<CommentsResource, BackendErrorsResource>(
+    const { data, error } = await query<CommentsResource, BackendErrorsResource>(
       `/frames/${frameId}/comments`,
     )
 

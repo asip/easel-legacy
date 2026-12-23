@@ -11,7 +11,7 @@ import { useAccount } from '@/composables'
 
 export const useComment = function () {
   const { t } = useI18n()
-  const { mutationApi } = useApi()
+  const { mutation } = useApi()
 
   const { flash, clearFlash } = useFlash()
   const { copy } = useEntity<Comment, CommentResource>()
@@ -81,7 +81,7 @@ export const useComment = function () {
       },
     }
 
-    const { error } = await mutationApi<CommentResource, BackendErrorsResource>(
+    const { error } = await mutation<CommentResource, BackendErrorsResource>(
       `/frames/${frameId}/comments`,
       {
         method: 'post',
@@ -106,7 +106,7 @@ export const useComment = function () {
       },
     }
 
-    const { data: commentAttrs, error } = await mutationApi<CommentResource, BackendErrorsResource>(
+    const { data: commentAttrs, error } = await mutation<CommentResource, BackendErrorsResource>(
       `/frames/${comment.value.frame_id?.toString() ?? ''}/comments/${comment.value.id?.toString() ?? ''}`,
       {
         method: 'put',
@@ -127,7 +127,7 @@ export const useComment = function () {
   const deleteComment = async (comment: Comment): Promise<void> => {
     clearFlash()
 
-    const { error } = await mutationApi<CommentResource, BackendErrorsResource>(
+    const { error } = await mutation<CommentResource, BackendErrorsResource>(
       `/frames/${comment.frame_id?.toString() ?? ''}/comments/${comment.id?.toString(10) ?? ''}`,
       {
         method: 'delete',

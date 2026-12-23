@@ -6,7 +6,7 @@ import type { BackendErrorsResource } from '@vesperjs/vue'
 import type { TagsResource } from '@/types'
 
 export const useTagSearch = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { flash, clearFlash } = useFlash()
   const { backendErrorInfo } = useApiError(flash)
@@ -14,7 +14,7 @@ export const useTagSearch = function () {
   const list = ref<string[]>([])
 
   const filterBy = async (name: string, { signal }: { signal: AbortSignal }): Promise<void> => {
-    const { data, error } = await queryApi<TagsResource, BackendErrorsResource>('/tags/search', {
+    const { data, error } = await query<TagsResource, BackendErrorsResource>('/tags/search', {
       query: { q: name },
       signal,
     })

@@ -8,7 +8,7 @@ import type { AccountResource } from '@/types'
 import { useAccountStore } from '@/stores'
 
 export const useAccount = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { account } = storeToRefs(useAccountStore())
   // const { account } = useAccountStore()
@@ -33,7 +33,7 @@ export const useAccount = function () {
       return
     } */
 
-    const { data: accountAttrs, error } = await queryApi<AccountResource, BackendErrorsResource>(
+    const { data: accountAttrs, error } = await query<AccountResource, BackendErrorsResource>(
       '/account',
     )
 
