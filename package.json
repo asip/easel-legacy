@@ -50,7 +50,7 @@
     "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.1",
     "markuplint": "^5.11.0",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "rails-vite-plugin": "^0.4.0",
     "tailwindcss": "^4.3.5",
