@@ -14,7 +14,7 @@ gem "propshaft", "~> 1.3.2"
 gem "pg", "~> 1.7.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.2.0"
+gem "puma", "~> 8.2.1"
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", "~> 0.1.30", require: false
@@ -38,7 +38,7 @@ gem "turbo-mount", "~> 0.4.5"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", "~> 1.27.0", require: false
+gem "bootsnap", "~> 1.27.1", require: false
 
 # vite integration
 gem "rails_vite", "~> 0.4.1"
@@ -70,7 +70,7 @@ gem "jwt", "3.5.0"
 gem "googleauth", "~> 1.18.0"
 
 # settings
-gem "config", "~> 5.6.1"
+gem "config", "~> 5.7.0"
 
 # paging
 gem "pagy", "~> 43.8.14"
@@ -122,7 +122,7 @@ group :development do
   gem "web-console", "~> 4.3.0"
 
   # Add speed badges [https://github.com/MiniProfiler/rack-mini-profiler]
-  gem "rack-mini-profiler", "~> 5.0.2"
+  gem "rack-mini-profiler", "~> 6.0.0"
 
   gem "annotaterb", "~> 4.26.0"
   gem "rails-erd", "~> 2.2.0"
