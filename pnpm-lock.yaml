@@ -27,8 +27,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1(nanostores@1.5.5)
       '@regle-rules/i18n':
-        specifier: 0.2.3
-        version: 0.2.3(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))
+        specifier: 0.2.4
+        version: 0.2.4(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))
       '@regle/core':
         specifier: ^1.31.0
         version: 1.31.0(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))
@@ -39,8 +39,8 @@ importers:
         specifier: ^1.31.0
         version: 1.31.0(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(valibot@1.6.0(typescript@6.0.3))(vue@3.6.0-rc.20(typescript@6.0.3))
       '@valibot-i18n/vue':
-        specifier: 0.2.0
-        version: 0.2.0(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3))
+        specifier: 0.2.1
+        version: 0.2.1(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3))
       '@vesperjs/vue':
         specifier: 0.19.0
         version: 0.19.0(@vue/devtools-api@8.2.1)(@vue/reactivity@3.6.0-rc.20)(@vue/runtime-core@3.6.0-rc.20)(@vue/runtime-dom@3.6.0-rc.20)(vue@3.6.0-rc.20(typescript@6.0.3))
@@ -655,8 +655,8 @@ packages:
   '@rails/actioncable@8.1.401':
     resolution: {integrity: sha512-eZdEy9UmnsaeDHr5G5nFhdgsaMo9EZVq2JMAjqtNmVDqnKWHwvTMt0Ah1CWBf7g7BDLR3WCDgHS2aOhbpjqkWw==}
 
-  '@regle-rules/i18n@0.2.3':
-    resolution: {integrity: sha512-K4w+J0b7B3Oh+KaaFHYVnAWbgWrHvrdTQoTGeWzU2uXJ3sJsWShfI0/Rr18VeOEPihdZnWHl+5zcYgaUdBrFvg==}
+  '@regle-rules/i18n@0.2.4':
+    resolution: {integrity: sha512-peBdkLPcc1Moe11lRfYeUBNx2BG67j1CmC9Sq+8iZpfi7UgLckZoWpuAH7QUubuvn4ClaQughr6yXxWmyKYViQ==}
 
   '@regle/core@1.31.0':
     resolution: {integrity: sha512-7IIHpTx2ZeE/BWHlLDD64S0XMLumoh0vgua92tT8B9gg+KkKj+iDbqpBLY70AqCt6WgW9Cgi8Zteno26OWjKJg==}
@@ -980,8 +980,8 @@ packages:
     resolution: {integrity: sha512-e9PamQeZQ8a69fJwJ4jX18GIGFUgnax2uKBVWJlXznN7wJI8crevWDo3hKIDE5Yw9MAwlb7ICG/uV3DAq4EfsQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@valibot-i18n/vue@0.2.0':
-    resolution: {integrity: sha512-gefhDhLKU92oq5Du2lGHNSVnaz3TlqokjmYUdRX8fLKtPT47dXX7P95rcRWNL44IYKMLVqIyFp0wY9qCeM+JYA==}
+  '@valibot-i18n/vue@0.2.1':
+    resolution: {integrity: sha512-aMKCgF1XXE5zbssU9rFvxrIZdRDZJk7jH5cZHN51LlNW56INAUE8ZCAwmQRu3jTikmsllUZua+RN0oM8AGe0Bw==}
 
   '@vesperjs/shared@0.19.0':
     resolution: {integrity: sha512-ZGEdva5htyUit3CV9vnpxz6hoO8pV6R+sz4SQ46OiYkICmjp/7Ej0Kd2mGeomKDoup2/sGBxHlvBq+plD5kycA==}
@@ -2501,7 +2501,7 @@ snapshots:
 
   '@rails/actioncable@8.1.401': {}
 
-  '@regle-rules/i18n@0.2.3(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))':
+  '@regle-rules/i18n@0.2.4(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))':
     dependencies:
       '@regle/core': 1.31.0(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))
       '@regle/rules': 1.31.0(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))
@@ -2788,7 +2788,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       eslint-visitor-keys: 5.0.1
 
-  '@valibot-i18n/vue@0.2.0(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3))':
+  '@valibot-i18n/vue@0.2.1(typescript@6.0.3)(vue@3.6.0-rc.20(typescript@6.0.3))':
     dependencies:
       valibot: 1.6.0(typescript@6.0.3)
       vue-i18n: 11.5.3(vue@3.6.0-rc.20(typescript@6.0.3))
