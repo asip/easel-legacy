@@ -5,7 +5,7 @@ export {
   useImagePreview,
   usePhotoSwipe,
   useTagify,
-  useToast,
+  useToasts,
   useModal,
 } from './ui'
 

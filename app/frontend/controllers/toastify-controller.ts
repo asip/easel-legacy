@@ -1,7 +1,7 @@
 // import Toastify from 'toastify-js'
 import ApplicationController from './application-controller'
 
-import { useToast } from '@/composables'
+import { useToasts } from '@/composables'
 
 export default class ToastifyController extends ApplicationController {
   static values = {
@@ -11,7 +11,7 @@ export default class ToastifyController extends ApplicationController {
   declare readonly flashesValue: string
 
   connect(): void {
-    const { toasts } = useToast()
+    const { toasts } = useToasts()
 
     const flashes = this.flashesValue
       ? (JSON.parse(this.flashesValue) as Record<string, string[]>)

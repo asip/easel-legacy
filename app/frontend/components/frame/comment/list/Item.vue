@@ -12,13 +12,13 @@ import {
   useCommentSchemas,
   useRegleI18n,
   useRefCookie,
-  useToast,
+  useToasts,
 } from '@/composables'
 
 // If running in Node.js or SSR, uncomment the following line:
 // import { URLSearchParams } from 'url'
 
-const { toasts } = useToast()
+const { toasts } = useToasts()
 
 const { refItems } = useRefCookie()
 

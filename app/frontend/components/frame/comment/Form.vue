@@ -5,12 +5,12 @@ import {
   useComments,
   useCommentSchemas,
   useRegleI18n,
-  useToast,
+  useToasts,
 } from '@/composables'
 
 const { frameId } = defineProps<{ frameId: string }>()
 
-const { toasts } = useToast()
+const { toasts } = useToasts()
 
 // console.log('loggedIn:', loggedIn.value)
 

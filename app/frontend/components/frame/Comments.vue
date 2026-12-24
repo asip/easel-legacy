@@ -6,7 +6,7 @@ import { backend } from '@/config.json'
 
 import { useLocale } from '@vesperjs/vue'
 
-import { useAccount, /* useComments , */ useRoute, useToast, useConfig } from '@/composables'
+import { useAccount, /* useComments , */ useRoute, useToasts, useConfig } from '@/composables'
 
 /*
 const { viewData } = defineProps<{ viewData?: any }>()
@@ -14,7 +14,7 @@ globalThis.console.log(JSON.stringify(viewData))
 */
 
 const { autodetect } = useLocale()
-const { toasts } = useToast()
+const { toasts } = useToasts()
 const { baseURL } = useConfig()
 const { authenticate, flash } = useAccount()
 // const { getComments } = useComments()

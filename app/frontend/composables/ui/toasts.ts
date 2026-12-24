@@ -4,7 +4,7 @@ import { useToastify } from './toastify'
 
 import type { Flash } from '@vesperjs/vue'
 
-export const useToast = () => {
+export const useToasts = () => {
   const { toast } = useToastify({
     duration: 2000,
     style: { 'border-radius': '5px' },
