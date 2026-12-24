@@ -2,7 +2,7 @@
 import CommentList from './comment/List.vue'
 import CommentForm from './comment/Form.vue'
 
-import { app } from '@/settings.json'
+import { backend } from '@/config.json'
 
 import { useLocale } from '@vesperjs/vue'
 
@@ -21,7 +21,7 @@ const { authenticate, flash } = useAccount()
 
 autodetect()
 
-baseURL.value = app.api.baseURL
+baseURL.value = backend.api.baseURL
 
 await authenticate()
 toasts.value = flash.value
