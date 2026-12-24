@@ -15,12 +15,12 @@ export const useToastify = function (options?: StartToastifyInstance.Options) {
       },
       set(value: StartToastifyInstance.Options | undefined) {
         toastRef.value = value
-        setOption(value)
+        showToast(value)
       },
     }
   })
 
-  const setOption = (value: StartToastifyInstance.Options | undefined): void => {
+  const showToast = (value: StartToastifyInstance.Options | undefined): void => {
     if (value) Toastify({ ...options, ...value }).showToast()
   }
 
