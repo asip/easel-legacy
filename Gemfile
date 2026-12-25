@@ -73,7 +73,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.7.0"
 
 # paging
-gem "pagy", "~> 43.8.14"
+gem "pagy", "~> 43.8.15"
 
 # tags
 gem "no_fly_list", "0.8.0"
