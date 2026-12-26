@@ -6,7 +6,7 @@ import { TurboMount } from 'turbo-mount'
 import { registerComponent } from 'turbo-mount/vue'
 
 import { i18n } from '@/i18n'
-import index from '@/components/index.vue'
+import index from '@/index.vue'
 
 type Data = Record<string, unknown>
 
