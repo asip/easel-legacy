@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { onMounted, onUnmounted, useTemplateRef } from 'vue'
-import { type Options } from 'vanilla-calendar-pro'
+import type { Options } from 'vanilla-calendar-pro'
 
 import { useVanillaCalendarPro } from '@/composables'
 
