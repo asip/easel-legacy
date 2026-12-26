@@ -1,7 +1,2 @@
-minimumReleaseAgeExclude:
-  - '@vesperjs/shared@0.19.0'
-  - '@vesperjs/vue@0.19.0'
-  - '@regle-rules/i18n@0.2.4'
-  - '@valibot-i18n/vue@0.2.1'
 overrides:
-  vue: ^3.6.0-rc.20
+  vue: ^3.6.0-rc.21
