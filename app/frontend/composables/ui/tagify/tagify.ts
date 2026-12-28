@@ -14,7 +14,13 @@ export const useTagify = function (
   el: HTMLInputElement | HTMLTextAreaElement,
   tagList: Ref<string[] | undefined>,
   options: TagifyOptions,
-) {
+): {
+  tagify: Tagify | null
+  tags: Ref<string[] | undefined>
+  init: () => void
+  extend: (func: (tagify: Tagify) => void) => void
+  close: () => void
+} {
   const autocompleteTags = options.autocompleteTags
   if (options.autocompleteTags) delete options.autocompleteTags
 

@@ -4,7 +4,12 @@ import PhotoSwipeLightbox from 'photoswipe/lightbox'
 export const usePhotoSwipe = function (
   selector: string,
   options?: Partial<PreparedPhotoSwipeOptions> & { anchor?: string },
-) {
+): {
+  lightbox: PhotoSwipeLightbox | undefined
+  init: () => Promise<void>
+  extend: (func: (lightbox: PhotoSwipeLightbox) => void) => void
+  close: () => void
+} {
   const anchor = options?.anchor ? options.anchor : 'a'
   if (options?.anchor) delete options.anchor
   const initialZoomLevel = options?.initialZoomLevel ?? 'fit'

@@ -16,7 +16,14 @@ export const useVanillaCalendarPro = function ({
   dates,
   calendar,
   options,
-}: VanillaCalendarProOptions) {
+}: VanillaCalendarProOptions): {
+  calendar: Calendar | null | undefined
+  selectedDate: Ref<Date | null | undefined, Date | null | undefined>
+  selectedDates: Ref<Date[] | null | undefined>
+  init: () => void
+  extend: (options: Options) => void
+  close: () => void
+} {
   const fmt = options?.fmt ?? 'YYYY/MM/DD'
   const fmtMonth = options?.fmtMonth ?? 'YYYY/MM'
 

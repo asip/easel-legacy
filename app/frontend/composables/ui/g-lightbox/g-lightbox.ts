@@ -285,7 +285,11 @@ export const useGLightbox = function ({
   factory?: typeof GLightbox
   selector: string | undefined
   options?: Glightbox.Options
-}) {
+}): {
+  lightbox: GLightboxInit | null,
+  init: () => void,
+  close: () => void,
+} {
   let lightbox: GLightboxInit | null = null
 
   const init = (): void => {
