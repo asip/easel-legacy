@@ -70,6 +70,7 @@ Rails.application.routes.draw do
 
   namespace :account do
     resource :password, only: [ :show, :edit, :update ]
+    resource :email, only: [ :show, :edit, :update ]
   end
 
   scope :profile do

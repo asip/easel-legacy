@@ -6,7 +6,8 @@ module Users::Registrations::Confirmable
   include Users::Registrations::ParameterConfiguration
   include ::Confirmable
 
-  FORM_PARAMS = [ :name, :email, :password, :password_confirmation, :image, :profile, :time_zone, :confirming ]
+  SIGN_UP_PARAMS = [ :name, :email, :password, :password_confirmation, :image, :profile, :time_zone, :confirming ]
+  ACCOUNT_UPDATE_PARAMS = [ :name, :password, :password_confirmation, :image, :profile, :time_zone, :confirming ]
 
   protected
 
@@ -32,11 +33,11 @@ module Users::Registrations::Confirmable
 
   # If you have extra params to permit, append them to the sanitizer.
   def configure_sign_up_params
-    devise_parameter_sanitizer.permit(:sign_up, keys: FORM_PARAMS)
+    devise_parameter_sanitizer.permit(:sign_up, keys: SIGN_UP_PARAMS)
   end
 
   # If you have extra params to permit, append them to the sanitizer.
   def configure_account_update_params
-    devise_parameter_sanitizer.permit(:account_update, keys: FORM_PARAMS)
+    devise_parameter_sanitizer.permit(:account_update, keys: ACCOUNT_UPDATE_PARAMS)
   end
 end
