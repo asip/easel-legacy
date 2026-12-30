@@ -52,7 +52,12 @@
       </div>
 
       <div class="navbar-end flex gap-2 pr-5">
-        <label for="search-sidebar" class="btn btn-outline btn-primary">
+        <%= link_to root_path, "data-controller": "query",
+                               "data-action": "click->query#setQueryMap",
+                               "data-query-q-value": JsonUtil.stringify({}) do %>
+          <i class="icon-refresh-cw"></i>
+        <% end %>
+        <label for="search-sidebar" class="">
           <i class="icon-search"></i>
         </label>
       </div>
