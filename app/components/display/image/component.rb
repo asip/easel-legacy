@@ -14,7 +14,7 @@ class Display::Image::Component < ViewComponent::Base
   def get_urls(model:, original:)
     model_class = model.class
     if model_class == Frame && model.file.present?
-      img_url = model.file_proxy_url(:three)
+      img_url = model.file_proxy_url(:six)
       link_url = original ? model.file_proxy_url(:original) : nil
     elsif model_class == User
       img_url = model.image_url_for_view(:three)
