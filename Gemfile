@@ -38,7 +38,7 @@ gem "turbo-mount", "~> 0.4.5"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", "~> 1.27.1", require: false
+gem "bootsnap", "~> 1.27.2", require: false
 
 # vite integration
 gem "rails_vite", "~> 0.4.1"
@@ -65,7 +65,7 @@ gem "rambulance", "~> 3.3.0"
 gem "devise", "5.0.4"
 gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
-gem "jwt", "3.6.0"
+gem "jwt", "3.6.1"
 
 gem "googleauth", "~> 1.18.0"
 
@@ -73,7 +73,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.7.0"
 
 # paging
-gem "pagy", "~> 43.9.0"
+gem "pagy", "~> 43.9.1"
 
 # tags
 gem "no_fly_list", "0.8.0"
@@ -132,7 +132,7 @@ group :development do
   gem "rubocop-rails-omakase", "~> 1.1.0", require: false
   gem "ruby-lsp", "~> 0.26.11", require: false
 
-  gem "reek", "~> 6.6.0", require: false
+  gem "reek", "~> 6.7.0", require: false
   gem "traceroute", "~> 0.8.1"
 end
 
