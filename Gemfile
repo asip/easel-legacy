@@ -128,7 +128,7 @@ group :development do
   gem "rails-erd", "~> 2.2.0"
   # Ruby style guide, linter, and formatter
   gem "rubocop", "~> 1.93.0", require: false
-  gem "rubocop-rails", "~> 2.38.0", require: false
+  gem "rubocop-rails", "~> 2.39.0", require: false
   gem "rubocop-rails-omakase", "~> 1.1.0", require: false
   gem "ruby-lsp", "~> 0.26.11", require: false
 

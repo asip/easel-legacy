@@ -11,7 +11,7 @@
 # GitHub Repo: https://github.com/marcoroth/herb
 #
 
-version: 0.11.3
+version: 0.12.0
 
 # # Framework and template engine configuration
 #
@@ -40,6 +40,13 @@ framework: ruby
 
 linter:
   enabled: true
+  rules:
+    actionview-no-controller-state-in-partials:
+      enabled: false
+    html-no-underscores-in-attribute-names:
+      enabled: false
+    html-no-self-closing:
+      enabled: false
 
   # # Exit with error code when diagnostics of this severity or higher are present
   # # Valid values: error (default), warning, info, hint
@@ -91,7 +98,6 @@ formatter:
   indentWidth: 2
   indentStyle: space
   maxLineLength: 80
-
   # # Additional patterns beyond the defaults for formatting
   # include:
   #   - '**/*.xml.erb'

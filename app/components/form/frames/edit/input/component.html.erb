@@ -12,8 +12,10 @@
           </td>
         </tr>
   <% end %>
+  <% if false %>
+  <%= render Display::Image::Preview::Component.new(model: @frame) %>
+  <% end %>
 -->
-<%#= render Display::Image::Preview::Component.new(model: @frame) %>
 <div class="flex justify-center">
   <table class="table table-bordered table-rounded">
     <tbody>
